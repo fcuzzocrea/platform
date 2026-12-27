@@ -1,5 +1,5 @@
 ---
-files:
+sources:
   - 'drivers/mss/mss_spi/mss_spi.c'
   - 'drivers/mss/mss_gpio/mss_gpio.c'
   - 'drivers/mss/mss_rtc/mss_rtc.c'
@@ -25,5 +25,5 @@ files:
   - 'mpfs_hal/startup_gcc/newlib_stubs.c'
   
 includes:
-  - 'lib/libplatform'
+  - '.'
 
